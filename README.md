@@ -49,3 +49,4 @@ This is a frontend-only academic prototype. Data is held in React state and rese
 
 ## Developed By
 Umair - University of Kotli AJK
+- Login and Logout Feature Updated
