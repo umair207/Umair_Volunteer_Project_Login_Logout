@@ -46,3 +46,6 @@ Overview, Find Opportunities, My Sign-ups, My Hours, Notifications, Organization
 ## Important
 
 This is a frontend-only academic prototype. Data is held in React state and resets on refresh. Authentication, database, real email, actual QR camera scanning, secure role permissions, and CSV/backend integrations are not connected. Connect Supabase and implement server-side authorization before production use.
+
+## Developed By
+Umair - University of Kotli AJK
